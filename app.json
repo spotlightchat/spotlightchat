@@ -1,12 +1,16 @@
 {
   "expo": {
-    "name": "MovieText",
+    "name": "Spotlight Chat",
     "slug": "MovieText",
     "version": "1.0.1",
+    "platforms": [
+      "android"
+    ],
     "updates": {
-      "enabled": true,
       "checkAutomatically": "ON_LOAD",
-      "fallbackToCacheTimeout": 0
+      "fallbackToCacheTimeout": 0,
+      "enabled": true,
+      "url": "https://u.expo.dev/f0b3f099-c444-4261-992e-b0a822d59504"
     },
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -22,10 +26,19 @@
     },
     "android": {
       "package": "com.itachikyo.MovieText",
-      "versionCode": 7,
+      "versionCode": 11,
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false,
       "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "MODIFY_AUDIO_SETTINGS",
+        "CAMERA",
+        "RECORD_AUDIO",
+        "MODIFY_AUDIO_SETTINGS",
+        "CAMERA",
+        "RECORD_AUDIO",
+        "MODIFY_AUDIO_SETTINGS",
         "CAMERA",
         "RECORD_AUDIO",
         "MODIFY_AUDIO_SETTINGS"
@@ -35,6 +48,9 @@
         "foregroundImage": "./assets/images/android-icon-foreground.png",
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "runtimeVersion": {
+        "policy": "appVersion"
       }
     },
     "web": {
@@ -65,6 +81,9 @@
       "eas": {
         "projectId": "f0b3f099-c444-4261-992e-b0a822d59504"
       }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
     }
   }
 }
